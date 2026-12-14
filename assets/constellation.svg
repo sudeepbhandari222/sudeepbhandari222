@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1000" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0c1322" />
+      <stop offset="100%" stop-color="#070a12" />
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="72%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#facc15" stop-opacity="0.11" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#94a3b8" fill-opacity="0.12" />
+    </pattern>
+  </defs>
+  <rect width="1000" height="320" rx="16" fill="url(#cardBg)" />
+  <rect width="1000" height="320" rx="16" fill="url(#dots)" />
+  <rect width="1000" height="320" rx="16" fill="url(#amberGlow)" />
+  <rect x="0.75" y="0.75" width="998.5" height="318.5" rx="15.25" stroke="#334155" stroke-opacity="0.7" />
+
+  <rect x="44" y="28" width="174" height="20" rx="4" fill="#1e293b" />
+  <text x="54" y="41.5" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">PROJECT CONSTELLATION</text>
+  <text x="44" y="82" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="700" font-size="26">A universe of work</text>
+
+  <!-- Connection lines with animated signal -->
+  <line x1="190" y1="192" x2="500" y2="180" stroke="#475569" stroke-dasharray="4 6" />
+  <line x1="500" y1="180" x2="810" y2="150" stroke="#475569" stroke-dasharray="4 6" />
+  <line x1="500" y1="180" x2="770" y2="258" stroke="#475569" stroke-dasharray="4 6" />
+
+  <circle r="3.5" fill="#facc15">
+    <animateMotion dur="3.5s" repeatCount="indefinite" path="M 190 192 L 500 180 L 810 150" />
+  </circle>
+  <circle r="3" fill="#38bdf8">
+    <animateMotion dur="4s" repeatCount="indefinite" path="M 810 150 L 500 180 L 770 258" />
+  </circle>
+
+  <!-- Left Node: SwasthyaSutra -->
+  <g transform="translate(190 192)">
+    <circle r="24" fill="#facc15" fill-opacity="0.14" stroke="#facc15" stroke-opacity="0.65" />
+    <rect x="-8" y="-10" width="16" height="20" rx="2" fill="#fde047" />
+    <text x="0" y="44" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-weight="700" font-size="13">SwasthyaSutra</text>
+    <text x="0" y="62" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">JavaScript · React</text>
+  </g>
+
+  <!-- Center Node: portfolio- -->
+  <g transform="translate(500 180)">
+    <circle r="54" stroke="#facc15" stroke-opacity="0.2" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite" />
+    </circle>
+    <circle r="38" fill="#facc15" fill-opacity="0.16" stroke="#facc15" stroke-opacity="0.85" />
+    <rect x="-11" y="-14" width="22" height="28" rx="3" fill="#fde047" />
+    <text x="0" y="72" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-weight="700" font-size="14">portfolio-</text>
+    <text x="0" y="90" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">Three.js · 1 star</text>
+  </g>
+
+  <!-- Top-Right Node: Grasshoppers-Playground -->
+  <g transform="translate(810 150)">
+    <circle r="26" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.65" />
+    <rect x="-8" y="-10" width="16" height="20" rx="2" fill="#7dd3fc" />
+    <text x="0" y="44" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-weight="700" font-size="13">Grasshoppers-Playground</text>
+    <text x="0" y="62" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">TypeScript · Socket.IO</text>
+  </g>
+
+  <!-- Bottom-Right Node: sudeepbhandari222 -->
+  <g transform="translate(770 258)">
+    <circle r="18" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5" />
+    <rect x="-6" y="-8" width="12" height="16" rx="2" fill="#93c5fd" />
+    <text x="0" y="34" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12">sudeepbhandari222</text>
+  </g>
+</svg>

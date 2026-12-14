@@ -1,79 +1,79 @@
 <div align="center">
 
 <a href="https://sudeep-portfolio-delta.vercel.app/">
-  <img src="./assets/hero.svg" alt="Sudeep Bhandari — Web Developer & Hackathon Builder" width="100%" />
-</a>
-
-<br /><br />
-
-<a href="https://sudeep-portfolio-delta.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=620&lines=Aspiring+Web+Developer+from+Nepal+%F0%9F%87%B3%F0%9F%87%B5;Building+Real-Time+Apps+%26+3D+Web+Experiences;1st+Runner-Up+%40+NIT+Legend+%C3%97+Butwal+Hackathon;Currently+Exploring+JavaScript%2C+TypeScript+%26+React" alt="Typing SVG" />
+  <img src="./assets/hero.svg" alt="Sudeep Bhandari — Living Identity" width="100%" />
 </a>
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/3D_Portfolio-0a0a0b?style=for-the-badge&logo=vercel&logoColor=white)](https://sudeep-portfolio-delta.vercel.app/)
-[![Email](https://img.shields.io/badge/santaghah%40gmail.com-0a0a0b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santaghah@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0a0a0b?style=for-the-badge&logo=whatsapp&logoColor=39FF14)](https://wa.me/9779761555550)
+**Frontend & full-stack builder — on the public internet**  
+*Just a beginner eager to learn, build, and ship.*
+
+[GitHub](https://github.com/sudeepbhandari222) · [3D Portfolio](https://sudeep-portfolio-delta.vercel.app/) · [Email](mailto:santaghah@gmail.com)
 
 </div>
 
 ---
 
-### `// About Me`
+## Identity, with signal
 
-- 🌱 Learning and building across **HTML, CSS, JavaScript, TypeScript, React, and Node.js**
-- 🏆 **1st Runner-Up** at the **Website Design Hackathon** (NIT Legend × Butwal Sub-Metropolitan City — May 30, 2026)
-- 💡 Participated in **HubIT Ideathon** & shipped real-world web apps with friends
-- 🌐 Explore my interactive 3D world at **[sudeep-portfolio-delta.vercel.app](https://sudeep-portfolio-delta.vercel.app/)**
+> Focus: `'JavaScript'` · `'TypeScript'` · `'CSS'` · `'React'`  
+> Thoughtful collaboration, ambitious products, and building at hackathons in Nepal.  
+> 🏆 **1st Runner-Up** — Website Design Hackathon (NIT Legend × Butwal Sub-Metropolitan City)
 
 ---
 
-### `// Featured Builds`
+## What moves the work
 
-| Project | What it is | Stack | Links |
+<div align="center">
+  <img src="./assets/focus.svg" alt="Current Focus — Ideas taking shape" width="100%" />
+</div>
+
+---
+
+## The tools behind the signal
+
+<div align="center">
+  <img src="./assets/spectrum.svg" alt="Technology Spectrum" width="100%" />
+</div>
+
+---
+
+## Built, shipped, shared
+
+<div align="center">
+  <img src="./assets/constellation.svg" alt="Project Constellation — A universe of work" width="100%" />
+</div>
+
+<br />
+
+| Repository | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **3D Interactive Portfolio** | 8-room WebGL portfolio with custom GLSL shaders & smooth scroll | `React` `Three.js` `GLSL` `Lenis` | [Live](https://sudeep-portfolio-delta.vercel.app/) · [Code](https://github.com/sudeepbhandari222/portfolio-) |
-| **Grasshopper's Playground** | Real-time multiplayer party game hub (Sketch, Imposter, UNO) | `React` `TypeScript` `Node.js` `Socket.IO` | [Live](https://grasshoppers-playground.netlify.app) · [Code](https://github.com/sudeepbhandari222/Grasshoppers-Playground) |
-| **SwasthyaSutra** | AI-powered smart healthcare platform *(with Saurav Bhusal)* | `React` `Vite` `Tailwind` `Framer Motion` | [Live](https://swasthyasutra.vercel.app) · [Code](https://github.com/sudeepbhandari222/SwasthyaSutra) |
+| **[portfolio-](https://github.com/sudeepbhandari222/portfolio-)** | Interactive 3D web portfolio of Sudeep Bhandari built with React, Three.js, and custom GLSL shaders. | `JavaScript` `Three.js` | [Live Demo](https://sudeep-portfolio-delta.vercel.app/) |
+| **[SwasthyaSutra](https://github.com/sudeepbhandari222/SwasthyaSutra)** | AI-powered smart healthcare platform *(built in collaboration with Saurav Bhusal)*. | `React` `Tailwind` | [Live Demo](https://swasthyasutra.vercel.app/) |
+| **[Grasshoppers-Playground](https://github.com/sudeepbhandari222/Grasshoppers-Playground)** | Real-time cross-device multiplayer party game hub (Sketch, Imposter, UNO). | `TypeScript` `Socket.IO` | [Live Demo](https://grasshoppers-playground.netlify.app/) |
+| **[sudeepbhandari222](https://github.com/sudeepbhandari222/sudeepbhandari222)** | Living identity profile & automated GitHub stats. | `SVG` `Actions` | [Profile](https://github.com/sudeepbhandari222) |
 
 ---
 
-### `// Tech Stack`
+## The trail behind the work
 
 <div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=node.js&logoColor=339933)
-![Socket.io](https://img.shields.io/badge/Socket.IO-0d1117?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-0d1117?style=for-the-badge&logo=vite&logoColor=646CFF)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-
+  <img src="./assets/momentum.svg" alt="Contribution Energy — Every day leaves a trace" width="100%" />
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudeepbhandari222/sudeepbhandari222/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sudeepbhandari222/sudeepbhandari222/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/sudeepbhandari222/sudeepbhandari222/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 ---
 
-### `// GitHub Activity & Streak`
+## Make something worth noticing
 
 <div align="center">
-
-<img src="https://github-readme-streak-stats.demolab.com/?user=sudeepbhandari222&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" alt="GitHub Streak" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sudeepbhandari222&bg_color=0d1117&color=94a3b8&line=39ff14&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudeepbhandari222/sudeepbhandari222/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sudeepbhandari222/sudeepbhandari222/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/sudeepbhandari222/sudeepbhandari222/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
-
+  <a href="https://sudeep-portfolio-delta.vercel.app/">
+    <img src="./assets/contact.svg" alt="Open Channel — Build the next chapter" width="100%" />
+  </a>
 </div>

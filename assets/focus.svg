@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1000" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0c1322" />
+      <stop offset="100%" stop-color="#070a12" />
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="72%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#facc15" stop-opacity="0.11" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#94a3b8" fill-opacity="0.12" />
+    </pattern>
+  </defs>
+  <rect width="1000" height="260" rx="16" fill="url(#cardBg)" />
+  <rect width="1000" height="260" rx="16" fill="url(#dots)" />
+  <rect x="0.75" y="0.75" width="998.5" height="258.5" rx="15.25" stroke="#334155" stroke-opacity="0.7" />
+
+  <rect x="44" y="28" width="118" height="20" rx="4" fill="#1e293b" />
+  <text x="54" y="41.5" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5">CURRENT FOCUS</text>
+  <text x="44" y="84" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="26">Ideas taking shape</text>
+
+  <!-- 01 -->
+  <g transform="translate(44 128)">
+    <text x="0" y="0" fill="#38bdf8" font-family="system-ui, sans-serif" font-weight="800" font-size="32">01</text>
+    <line x1="0" y1="20" x2="270" y2="20" stroke="#1e293b" stroke-width="2" />
+    <rect x="0" y="19" width="90" height="2" fill="#38bdf8">
+      <animate attributeName="width" values="40;270;40" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="0" y="50" fill="#f1f5f9" font-family="ui-monospace, monospace" font-weight="700" font-size="15">JavaScript</text>
+    <text x="0" y="72" fill="#64748b" font-family="ui-monospace, monospace" font-size="12">Current focus</text>
+  </g>
+
+  <!-- 02 -->
+  <g transform="translate(364 128)">
+    <text x="0" y="0" fill="#cbd5e1" font-family="system-ui, sans-serif" font-weight="800" font-size="32">02</text>
+    <line x1="0" y1="20" x2="270" y2="20" stroke="#1e293b" stroke-width="2" />
+    <text x="0" y="50" fill="#f1f5f9" font-family="ui-monospace, monospace" font-weight="700" font-size="15">TypeScript &amp; React</text>
+    <text x="0" y="72" fill="#64748b" font-family="ui-monospace, monospace" font-size="12">In the build queue</text>
+  </g>
+
+  <!-- 03 -->
+  <g transform="translate(684 128)">
+    <text x="0" y="0" fill="#cbd5e1" font-family="system-ui, sans-serif" font-weight="800" font-size="32">03</text>
+    <line x1="0" y1="20" x2="270" y2="20" stroke="#1e293b" stroke-width="2" />
+    <text x="0" y="50" fill="#f1f5f9" font-family="ui-monospace, monospace" font-weight="700" font-size="15">CSS &amp; 3D Web</text>
+    <text x="0" y="72" fill="#64748b" font-family="ui-monospace, monospace" font-size="12">In the build queue</text>
+  </g>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1000" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0c1322" />
+      <stop offset="100%" stop-color="#070a12" />
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="72%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#facc15" stop-opacity="0.11" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#94a3b8" fill-opacity="0.12" />
+    </pattern>
+  </defs>
+  <rect width="1000" height="260" rx="16" fill="url(#cardBg)" />
+  <rect width="1000" height="260" rx="16" fill="url(#dots)" />
+  <rect x="0.75" y="0.75" width="998.5" height="258.5" rx="15.25" stroke="#334155" stroke-opacity="0.7" />
+  <rect x="44" y="28" width="166" height="20" rx="4" fill="#1e293b" />
+  <text x="54" y="41.5" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">TECHNOLOGY SPECTRUM</text>
+  <text x="44" y="84" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="700" font-size="26">The tools behind the work</text>
+  <g transform="translate(44 118)">
+    <rect x="0" y="0" width="32" height="32" rx="6" fill="#facc15" fill-opacity="0.16" stroke="#facc15" stroke-opacity="0.55" />
+    <text x="16" y="21" text-anchor="middle" fill="#facc15" font-family="ui-monospace, monospace" font-weight="700" font-size="12">JS</text>
+    <text x="0" y="58" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="700" font-size="15">JavaScript</text>
+    <text x="0" y="78" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">54% of public code</text>
+    <rect x="0" y="92" width="190" height="4" rx="2" fill="#1e293b" />
+    <rect x="0" y="92" width="130" height="4" rx="2" fill="#facc15">
+      <animate attributeName="opacity" values="1;0.55;1" dur="2.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <g transform="translate(278 118)">
+    <rect x="0" y="0" width="32" height="32" rx="6" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.55" />
+    <text x="16" y="21" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, monospace" font-weight="700" font-size="12">TS</text>
+    <text x="0" y="58" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="700" font-size="15">TypeScript</text>
+    <text x="0" y="78" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">34% of public code</text>
+    <rect x="0" y="92" width="190" height="4" rx="2" fill="#1e293b" />
+    <rect x="0" y="92" width="92" height="4" rx="2" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.55;1" dur="2.9s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <g transform="translate(512 118)">
+    <rect x="0" y="0" width="32" height="32" rx="6" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.55" />
+    <text x="16" y="21" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace, monospace" font-weight="700" font-size="12">CSS</text>
+    <text x="0" y="58" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="700" font-size="15">CSS / Tailwind</text>
+    <text x="0" y="78" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">8% of public code</text>
+    <rect x="0" y="92" width="190" height="4" rx="2" fill="#1e293b" />
+    <rect x="0" y="92" width="56" height="4" rx="2" fill="#a78bfa">
+      <animate attributeName="opacity" values="1;0.55;1" dur="3.3s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <g transform="translate(746 118)">
+    <rect x="0" y="0" width="32" height="32" rx="6" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.55" />
+    <text x="16" y="21" text-anchor="middle" fill="#fb7185" font-family="ui-monospace, monospace" font-weight="700" font-size="12">5</text>
+    <text x="0" y="58" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="700" font-size="15">HTML5</text>
+    <text x="0" y="78" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">4% of public code</text>
+    <rect x="0" y="92" width="190" height="4" rx="2" fill="#1e293b" />
+    <rect x="0" y="92" width="42" height="4" rx="2" fill="#fb7185">
+      <animate attributeName="opacity" values="1;0.55;1" dur="3.7s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
