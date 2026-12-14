@@ -6,7 +6,7 @@ from PIL import Image
 BASE = r"c:\Users\HP\OneDrive\Documents\Programming Stuff\portofolio\Projects\sudeepbhandari222"
 ASSETS = os.path.join(BASE, "assets")
 os.makedirs(ASSETS, exist_ok=True)
-PFP_PATH = r"c:\Users\HP\OneDrive\Documents\Programming Stuff\portofolio\github_pfp.png"
+PFP_PATH = os.path.join(ASSETS, "pfp.png")
 
 REPOS = 4
 STARS = 1
