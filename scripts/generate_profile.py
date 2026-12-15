@@ -1,7 +1,7 @@
 import os
 import json
 import urllib.request
-from PIL import Image
+from PIL import Image, ImageEnhance
 
 BASE = r"c:\Users\HP\OneDrive\Documents\Programming Stuff\portofolio\Projects\sudeepbhandari222"
 ASSETS = os.path.join(BASE, "assets")
@@ -57,51 +57,83 @@ CARD_DEFS = """  <defs>
     </pattern>
   </defs>"""
 
-# 1. HERO.SVG with dot-matrix silhouette from github_pfp.png
+# 1. HERO.SVG with high-detail ASCII art silhouette from assets/pfp.png
 def build_hero():
-    dots_svg = []
+    ascii_rows = []
+    ascii_chars = " .:-=+*#%W@"
     if os.path.exists(PFP_PATH):
-        im = Image.open(PFP_PATH).convert("L").resize((46, 46), Image.Resampling.BILINEAR)
+        cols, rows = 84, 52
+        im = Image.open(PFP_PATH).convert("L")
+        im = ImageEnhance.Contrast(im).enhance(1.3)
+        im = im.resize((cols, rows), Image.Resampling.LANCZOS)
         px = im.load()
-        cx_center, cy_center = 720, 200
-        cell = 6.2
-        start_x = cx_center - (46 * cell) / 2
-        start_y = cy_center - (46 * cell) / 2
-        for y in range(46):
-            for x in range(46):
-                # Circular mask inside radar ring
-                dx = (x - 22.5) / 22.5
-                dy = (y - 22.5) / 22.5
-                dist = (dx * dx + dy * dy) ** 0.5
-                if dist > 0.96:
-                    continue
-                v = px[x, y]
-                if v < 28:
-                    continue
-                gx = start_x + x * cell
-                gy = start_y + y * cell
-                r = 1.0 + (v / 255.0) * 1.45
-                if v > 200:
-                    col = "#f8fafc"
-                    op = 0.92
-                elif v > 130:
-                    col = "#fde68a" if (x + y) % 5 == 0 else "#cbd5e1"
-                    op = 0.72
-                else:
-                    col = "#38bdf8" if (x * y) % 7 == 0 else "#64748b"
-                    op = 0.45
-                edge_fade = max(0.15, 1.0 - max(0.0, dist - 0.72) / 0.24)
-                op *= edge_fade
-                if (x + y) % 19 == 0 and v > 140:
-                    dots_svg.append(
-                        f'<circle cx="{gx:.1f}" cy="{gy:.1f}" r="{r:.2f}" fill="{col}" opacity="{op:.2f}">'
-                        f'<animate attributeName="opacity" values="{op:.2f};0.25;{op:.2f}" dur="{2.2 + (x % 4)*0.6:.1f}s" repeatCount="indefinite" />'
-                        f'</circle>'
-                    )
-                else:
-                    dots_svg.append(f'<rect x="{gx - r:.1f}" y="{gy - r:.1f}" width="{r*2:.1f}" height="{r*2:.1f}" rx="0.6" fill="{col}" opacity="{op:.2f}" />')
 
-    dot_matrix = "\n    ".join(dots_svg)
+        cx_center, cy_center = 720, 200
+        dx_step = 3.35
+        dy_step = 5.45
+        start_x = cx_center - (cols * dx_step) / 2
+        start_y = cy_center - (rows * dy_step) / 2 + 4
+
+        for y in range(rows):
+            ny = (y - (rows - 1) / 2) / ((rows - 1) / 2)
+            row_spans = []
+            cur_col = None
+            cur_buf = []
+
+            def flush_buf():
+                if cur_buf:
+                    txt = "".join(cur_buf)
+                    if txt.strip():
+                        row_spans.append(f'<tspan fill="{cur_col}">{txt}</tspan>')
+                    else:
+                        row_spans.append(txt)
+
+            for x in range(cols):
+                nx = (x - (cols - 1) / 2) / ((cols - 1) / 2)
+                dist = (nx * nx + ny * ny) ** 0.5
+                v = px[x, y]
+                if dist > 0.94 or v < 22:
+                    ch = " "
+                    col = "#000000"
+                else:
+                    # Fade brightness smoothly near circular radar edge
+                    edge_fade = max(0.0, 1.0 - max(0.0, dist - 0.74) / 0.20)
+                    ve = int(v * edge_fade)
+                    if ve < 18:
+                        ch = " "
+                        col = "#000000"
+                    else:
+                        idx = min(len(ascii_chars) - 1, int((ve / 255.0) * (len(ascii_chars) - 1)))
+                        ch = ascii_chars[idx]
+                        if ve > 195:
+                            col = "#f8fafc"
+                        elif ve > 135:
+                            col = "#fde68a" if (x + y) % 7 == 0 else "#cbd5e1"
+                        elif ve > 75:
+                            col = "#38bdf8" if (x * 3 + y) % 9 == 0 else "#94a3b8"
+                        else:
+                            col = "#475569"
+
+                if col != cur_col:
+                    flush_buf()
+                    cur_col = col
+                    cur_buf = [ch]
+                else:
+                    cur_buf.append(ch)
+            flush_buf()
+
+            line_content = "".join(row_spans)
+            if line_content.strip():
+                gy = start_y + y * dy_step
+                # Subtle breathing opacity on alternating rows
+                anim = ""
+                if y % 6 == 0:
+                    anim = f'<animate attributeName="opacity" values="0.95;0.72;0.95" dur="{2.8 + (y % 5)*0.4:.1f}s" repeatCount="indefinite" />'
+                ascii_rows.append(
+                    f'<text x="{start_x:.1f}" y="{gy:.1f}" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="5.6" letter-spacing="0.2">{line_content}{anim}</text>'
+                )
+
+    dot_matrix = "\n    ".join(ascii_rows)
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" fill="none">
 {CARD_DEFS}
   <rect width="1000" height="500" rx="18" fill="url(#cardBg)" />
