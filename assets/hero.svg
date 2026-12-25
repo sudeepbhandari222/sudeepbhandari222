@@ -107,7 +107,7 @@
 
   <g transform="translate(44 416)">
     <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">REPOSITORIES</text>
-    <text x="0" y="34" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">4</text>
+    <text x="0" y="34" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">5</text>
   </g>
   <g transform="translate(260 416)">
     <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">STARS</text>
@@ -115,11 +115,11 @@
   </g>
   <g transform="translate(440 416)">
     <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">CONTRIBUTIONS</text>
-    <text x="0" y="34" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">41</text>
+    <text x="0" y="34" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">43</text>
   </g>
   <g transform="translate(680 416)">
     <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">FOLLOWERS</text>
-    <text x="0" y="34" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">0</text>
+    <text x="0" y="34" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">1</text>
   </g>
   <text x="956" y="468" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">sudeep-portfolio-delta.vercel.app</text>
 </svg>
