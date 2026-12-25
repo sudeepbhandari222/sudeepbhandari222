@@ -52,6 +52,7 @@
 | **[portfolio-](https://github.com/sudeepbhandari222/portfolio-)** | Interactive 3D web portfolio of Sudeep Bhandari built with React, Three.js, and custom GLSL shaders. | `JavaScript` `Three.js` | [Live Demo](https://sudeep-portfolio-delta.vercel.app/) |
 | **[SwasthyaSutra](https://github.com/sudeepbhandari222/SwasthyaSutra)** | AI-powered smart healthcare platform *(built in collaboration with Saurav Bhusal)*. | `React` `Tailwind` | [Live Demo](https://swasthyasutra.vercel.app/) |
 | **[Grasshoppers-Playground](https://github.com/sudeepbhandari222/Grasshoppers-Playground)** | Real-time cross-device multiplayer party game hub (Sketch, Imposter, UNO). | `TypeScript` `Socket.IO` | [Live Demo](https://grasshoppers-playground.netlify.app/) |
+| **[kishan-sathi](https://github.com/sudeepbhandari222/kishan-sathi)** | Accessible agricultural marketplace prototype with web + simulated Nepali keypad phone (IVR 55555). | `HTML5` `CSS3` `JS` | [Repository](https://github.com/sudeepbhandari222/kishan-sathi) |
 | **[sudeepbhandari222](https://github.com/sudeepbhandari222/sudeepbhandari222)** | Living identity profile & automated GitHub stats. | `SVG` `Actions` | [Profile](https://github.com/sudeepbhandari222) |
 
 ---

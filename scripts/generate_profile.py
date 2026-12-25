@@ -293,23 +293,32 @@ def build_constellation():
   <text x="44" y="82" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="700" font-size="26">A universe of work</text>
 
   <!-- Connection lines with animated signal -->
-  <line x1="190" y1="192" x2="500" y2="180" stroke="#475569" stroke-dasharray="4 6" />
-  <line x1="500" y1="180" x2="810" y2="150" stroke="#475569" stroke-dasharray="4 6" />
-  <line x1="500" y1="180" x2="770" y2="258" stroke="#475569" stroke-dasharray="4 6" />
+  <line x1="175" y1="145" x2="500" y2="180" stroke="#475569" stroke-dasharray="4 6" />
+  <line x1="215" y1="255" x2="500" y2="180" stroke="#475569" stroke-dasharray="4 6" />
+  <line x1="500" y1="180" x2="815" y2="145" stroke="#475569" stroke-dasharray="4 6" />
+  <line x1="500" y1="180" x2="775" y2="258" stroke="#475569" stroke-dasharray="4 6" />
 
   <circle r="3.5" fill="#facc15">
-    <animateMotion dur="3.5s" repeatCount="indefinite" path="M 190 192 L 500 180 L 810 150" />
+    <animateMotion dur="3.5s" repeatCount="indefinite" path="M 175 145 L 500 180 L 815 145" />
   </circle>
   <circle r="3" fill="#38bdf8">
-    <animateMotion dur="4s" repeatCount="indefinite" path="M 810 150 L 500 180 L 770 258" />
+    <animateMotion dur="4s" repeatCount="indefinite" path="M 215 255 L 500 180 L 775 258" />
   </circle>
 
-  <!-- Left Node: SwasthyaSutra -->
-  <g transform="translate(190 192)">
-    <circle r="24" fill="#facc15" fill-opacity="0.14" stroke="#facc15" stroke-opacity="0.65" />
-    <rect x="-8" y="-10" width="16" height="20" rx="2" fill="#fde047" />
-    <text x="0" y="44" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-weight="700" font-size="13">SwasthyaSutra</text>
-    <text x="0" y="62" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">JavaScript · React</text>
+  <!-- Top-Left Node: SwasthyaSutra -->
+  <g transform="translate(175 145)">
+    <circle r="22" fill="#facc15" fill-opacity="0.14" stroke="#facc15" stroke-opacity="0.65" />
+    <rect x="-7" y="-9" width="14" height="18" rx="2" fill="#fde047" />
+    <text x="0" y="40" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-weight="700" font-size="13">SwasthyaSutra</text>
+    <text x="0" y="56" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10.5">React · AI Health</text>
+  </g>
+
+  <!-- Bottom-Left Node: kishan-sathi -->
+  <g transform="translate(215 255)">
+    <circle r="20" fill="#4ade80" fill-opacity="0.14" stroke="#4ade80" stroke-opacity="0.65" />
+    <rect x="-7" y="-9" width="14" height="18" rx="2" fill="#86efac" />
+    <text x="0" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-weight="700" font-size="12.5">kishan-sathi</text>
+    <text x="0" y="52" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10.5">JS · Keypad IVR</text>
   </g>
 
   <!-- Center Node: portfolio- -->
@@ -324,15 +333,15 @@ def build_constellation():
   </g>
 
   <!-- Top-Right Node: Grasshoppers-Playground -->
-  <g transform="translate(810 150)">
-    <circle r="26" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.65" />
+  <g transform="translate(815 145)">
+    <circle r="24" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.65" />
     <rect x="-8" y="-10" width="16" height="20" rx="2" fill="#7dd3fc" />
-    <text x="0" y="44" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-weight="700" font-size="13">Grasshoppers-Playground</text>
-    <text x="0" y="62" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">TypeScript · Socket.IO</text>
+    <text x="0" y="42" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-weight="700" font-size="13">Grasshoppers-Playground</text>
+    <text x="0" y="58" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10.5">TypeScript · Socket.IO</text>
   </g>
 
   <!-- Bottom-Right Node: sudeepbhandari222 -->
-  <g transform="translate(770 258)">
+  <g transform="translate(775 258)">
     <circle r="18" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5" />
     <rect x="-6" y="-8" width="12" height="16" rx="2" fill="#93c5fd" />
     <text x="0" y="34" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12">sudeepbhandari222</text>
