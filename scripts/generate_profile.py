@@ -397,13 +397,15 @@ def build_contact():
   <text x="54" y="41.5" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">OPEN CHANNEL</text>
   <text x="44" y="84" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="700" font-size="28">Build the next chapter</text>
 
-  <g transform="translate(44 126)" font-family="ui-monospace, monospace" font-size="13">
+  <g transform="translate(44 118)" font-family="ui-monospace, monospace" font-size="13">
     <text x="0" y="0" fill="#64748b">GITHUB</text>
     <text x="96" y="0" fill="#e2e8f0">@sudeepbhandari222</text>
-    <text x="0" y="30" fill="#64748b">WEBSITE</text>
-    <text x="96" y="30" fill="#38bdf8">sudeep-portfolio-delta.vercel.app</text>
-    <text x="0" y="60" fill="#64748b">EMAIL</text>
-    <text x="96" y="60" fill="#e2e8f0">santaghah@gmail.com</text>
+    <text x="0" y="26" fill="#64748b">WEBSITE</text>
+    <text x="96" y="26" fill="#38bdf8">sudeep-portfolio-delta.vercel.app</text>
+    <text x="0" y="52" fill="#64748b">LINKEDIN</text>
+    <text x="96" y="52" fill="#cbd5e1">in/sudeep-bhandari-77294935b</text>
+    <text x="0" y="78" fill="#64748b">EMAIL</text>
+    <text x="96" y="78" fill="#e2e8f0">santaghah@gmail.com</text>
   </g>
 
   <!-- Glowing signal orb on right -->

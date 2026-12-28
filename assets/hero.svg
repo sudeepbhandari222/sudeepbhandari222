@@ -107,7 +107,7 @@
 
   <g transform="translate(44 416)">
     <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">REPOSITORIES</text>
-    <text x="0" y="34" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">5</text>
+    <text x="0" y="34" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">6</text>
   </g>
   <g transform="translate(260 416)">
     <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">STARS</text>
@@ -115,7 +115,7 @@
   </g>
   <g transform="translate(440 416)">
     <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">CONTRIBUTIONS</text>
-    <text x="0" y="34" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">43</text>
+    <text x="0" y="34" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="28">61</text>
   </g>
   <g transform="translate(680 416)">
     <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">FOLLOWERS</text>

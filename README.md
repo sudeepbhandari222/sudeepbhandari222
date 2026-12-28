@@ -9,7 +9,7 @@
 **Frontend & full-stack builder — on the public internet**  
 *Just a beginner eager to learn, build, and ship.*
 
-[GitHub](https://github.com/sudeepbhandari222) · [3D Portfolio](https://sudeep-portfolio-delta.vercel.app/) · [Email](mailto:santaghah@gmail.com)
+[GitHub](https://github.com/sudeepbhandari222) · [3D Portfolio](https://sudeep-portfolio-delta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sudeep-bhandari-77294935b/) · [Email](mailto:santaghah@gmail.com)
 
 </div>
 
